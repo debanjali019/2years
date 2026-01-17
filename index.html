@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story: The Evolution</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Decorative hearts in background -->
+    <div class="heart-decoration heart-float" style="top: 10%; left: 5%; animation-delay: 0s;"></div>
+    <div class="heart-decoration heart-float" style="top: 20%; right: 10%; animation-delay: 2s;"></div>
+    <div class="heart-decoration heart-float" style="top: 60%; left: 8%; animation-delay: 4s;"></div>
+    <div class="heart-decoration heart-float" style="top: 40%; right: 5%; animation-delay: 1s;"></div>
+    <div class="heart-decoration heart-float" style="top: 80%; left: 15%; animation-delay: 3s;"></div>
+    <div class="heart-decoration heart-float" style="top: 30%; right: 20%; animation-delay: 5s;"></div>
+    <div class="heart-decoration heart-float" style="top: 70%; right: 12%; animation-delay: 2.5s;"></div>
+    <div class="heart-decoration heart-float" style="top: 15%; left: 25%; animation-delay: 1.5s;"></div>
+    
+    <div class="container">
+        <div class="dashboard glass-card">
+            <h1 class="dashboard-title">2 years : The Evolution</h1>
+            
+            
+            
+            <div class="message-container glass-card">
+                <p class="sweet-message">Two years is a strange amount of time. Long enough to feel real, short enough to still surprise me sometimes. I still laugh at the fact that this started as a random Hinge connection like, statistically speaking, this should not have worked, and yet here we are, very much working in our own weird way.
+                    We’ve annoyed each other, misunderstood each other, tested each other’s patience, and somehow still kept choosing to stay. There were moments when walking away would’ve been easier  but I didn’t, we didn't. I hope it stays that way always.  Not because things were perfect, but because you were worth the effort even on the days when we were not at our best.
+                    Thank you for being patient with me when I’m dramatic, stubborn, or simply a lot. Thank you for choosing me even when I make absolutely no sense. And thank you for changing, adjusting, and growing not loudly, not for show, but quietly, in ways that actually matter. I see it. I feel it.
+                    I feel lucky to have you in my life, and even luckier that we’re growing together instead of apart. I hope we keep choosing each other  on good days, bad days, and all the boring in-between ones and keep becoming happier, stronger, and slightly wiser versions of ourselves.
+                    Also, before you scroll or get distracted —
+                    this song reminded me of you.
+                    Stay here for a bit and actually listen to the lyrics 🤍</p>
+            </div>
+            
+            <button class="start-quiz-btn">Start the Quiz</button>
+        </div>
+        
+        <!-- Quiz Section -->
+        <div class="quiz-container glass-card" id="quizContainer" style="display: none;">
+            <h2 class="quiz-title">Love Story Quiz</h2>
+            <div class="question-counter" id="questionCounter">Question 1 of 15</div>
+            
+            <div class="question-container" id="questionContainer">
+                <!-- Questions will be dynamically loaded here -->
+            </div>
+            
+            <!-- Cat GIF Modal -->
+            <div class="cat-gif-modal" id="catGifModal" style="display: none;">
+                <div class="cat-gif-overlay"></div>
+                <div class="cat-gif-content">
+                    <img id="catGifImage" src="" alt="Cat reaction">
+                    <p class="cat-message">Oops! Try again! ❤️</p>
+                    <button class="close-cat-btn" id="closeCatBtn">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Background Music -->
+    <audio id="backgroundMusic" loop>
+        <source src="Images/audio1.mpeg" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <!-- Music Control Button -->
+    <button class="music-toggle-btn" id="musicToggleBtn" title="Toggle Music">
+        <span id="musicIcon">🎵</span>
+    </button>
+    
+    <script src="script.js"></script>
+</body>
+</html>
